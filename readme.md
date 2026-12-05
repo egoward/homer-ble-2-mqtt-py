@@ -1,3 +1,5 @@
+> **Superseded:** this has been replaced by a Go version, [homer-ble-2-mqtt-go](https://github.com/House-Edonica/homer-ble-2-mqtt-go), which uses the same topics and payloads but much less CPU. It talks to the Bluetooth controller directly instead of going through BlueZ/D-Bus, and only republishes a device when its data changes (or once a minute). This Python version is no longer maintained.
+
 # What is it?
 
 Simple python script that listens to BLE packets and relays them onto MQTT.
